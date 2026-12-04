@@ -21,4 +21,3 @@ Hey, I'm Pavithra Lakshmi V 👋<br><br>👩‍💻 Information Science Engineer
 ---
 [![](https://komarev.com/ghpvc/?username=pavithralakshmiv&icon=0&color=0)](https://visitcount.itsvg.in)
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
